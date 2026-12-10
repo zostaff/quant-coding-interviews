@@ -6,6 +6,8 @@
 
 Match a limit order, price a fill against an informed seller, or find the worst drawdown in a price path. Each of the 60 exercises includes Python, C++ and Rust solutions that run against the same fixtures.
 
+[Worked examples](#four-problems-on-the-whiteboard) · [Preparation routes](#pick-a-preparation-route) · [All 60 exercises](#problem-index)
+
 ## Try one
 
 | Exercise | Your challenge |
@@ -26,10 +28,79 @@ python3 check.py max-drawdown --lang python
 
 Run `python3 check.py` for the full suite of 576 checks (192 cases × 3 languages).
 
+## Four problems on the whiteboard
+
+### 1. Find the worst drawdown
+
+A desk marked its book at **100, 120, 90, 130, 80**. You can scan the tape once. Which peak and subsequent price produce the largest loss?
+
+![Price, running peak and drawdown for all five marks](assets/running-peak.svg)
+
+Keep two numbers: the highest mark seen so far and the largest drop from it. On the third print the drawdown is 30. A new peak resets the current drop to zero, then the final print takes it to **50**. An increasing path has zero drawdown. This takes O(n) time and O(1) auxiliary space.
+
+[Read the exercise](problems/max-drawdown/) · [Inspect all four cases](problems/max-drawdown/tests.json)
+
+### 2. Replay the queue
+
+Two orders rest at the same price. An execution takes three units off the front. Does the unfilled part keep its place when a third order joins?
+
+![Five successive states of the FIFO queue](assets/fifo-replay.svg)
+
+Read left to right. Order 1 starts with five units and keeps its remaining two at the front. Cancelling order 2 leaves a single live order. The expected final output is two lines: `1 2` and `3 1`. For an interview follow-up, explain the cost of finding an arbitrary order to cancel in your chosen data structure.
+
+[Run the FIFO exercise](problems/queue-position/) · [Extend it to a two-sided book](problems/limit-book/)
+
+### 3. Price an informed fill
+
+An asset is equally likely to be worth 1, 2 or 3. You bid 2. The seller knows its value and can decline. Before you look at the outcomes, estimate the expected profit **per fill**.
+
+![Three possible values and the seller’s response to a bid of two](assets/adverse-selection.svg)
+
+The unconditional mean value is 2. Conditional on a fill, the value is equally likely to be 1 or 2. You pay 2 for an asset worth 1.5 on average. If the interviewer instead asks for P&L **per quote**, include the no-trade state: (−1 + 0 + 0) / 3 = −1/3.
+
+[Try the informed-seller problem](problems/bid-gets-hit/) · [Price a two-sided quote](problems/maker-spread/)
+
+### 4. Convert a price move under pressure
+
+A quote goes from 125 to 126. How many basis points did it move? Use the starting price for the denominator and keep the sign.
+
+![Conversion of a one-point move into 80 basis points](assets/basis-points.svg)
+
+Reverse the move as a mental check. From 126 back to 125 the change is approximately −79.37 bp, because the denominator changed. Run the signed examples offline or use the browser trainer for a timed round.
+
+[See the fixtures](problems/move-in-bps/tests.json) · [Start the timed drill](https://quantleak.zip/practice/move-in-bps)
+
+## Pick a preparation route
+
+| Goal | Exercise sequence | Question to answer aloud |
+|---|---|---|
+| Quant research | [Drawdown](problems/max-drawdown/) → [Lagged signals](problems/signal-backtest/) → [Factor P&L](problems/factor-pnl/) | Which quantities were known before the return occurred? |
+| Trading systems | [Ring buffer](problems/ring-buffer/) → [FIFO queue](problems/queue-position/) → [Limit book](problems/limit-book/) | What must remain true after a partial fill or cancellation? |
+| Probability & trading | [Bayes screen](problems/bayes-screen/) → [Informed fill](problems/bid-gets-hit/) → [Maker spread](problems/maker-spread/) | Which observations change the probabilities of the remaining outcomes? |
+| Desk arithmetic | [Quote midpoint](problems/mid-price/) → [Basis points](problems/move-in-bps/) → [Mixed drill](problems/desk-screen/) | What are the units, sign and rough magnitude before the exact calculation? |
+
+## Work in your language
+
+The checker accepts a problem directory name and an optional language. Start with one solution, open its fixtures, predict the output, then run it. C++ and Rust compile once per exercise in a temporary directory.
+
+```sh
+python3 check.py max-drawdown --lang python
+python3 check.py queue-position --lang cpp
+python3 check.py bid-gets-hit --lang rust
+```
+
+To feed your own tape directly to a solution:
+
+```sh
+printf '5\n100 120 90 130 80\n' | python3 problems/max-drawdown/solution.py
+# 50
+```
+
+Each folder contains the statement, `solution.py`, `solution.cpp`, `solution.rs`, and `tests.json`. The checker compares output tokens for exact-answer tasks and uses the absolute tolerance specified in the fixture for numerical answers. Try adding a boundary case to your local copy before reading the editorial.
+
 ## Problem index
 
-<details>
-<summary><strong>Coding</strong> · 30 exercises</summary>
+### Coding · 30 exercises
 
 | Exercise | Difficulty | Practice style |
 |---|---|---|
@@ -64,10 +135,8 @@ Run `python3 check.py` for the full suite of 576 checks (192 cases × 3 language
 | [Integer binomial call](problems/binomial-call/) | Hard | Jane Street |
 | [Seeded Monte Carlo call](problems/monte-carlo-call/) | Medium | Jane Street |
 
-</details>
 
-<details>
-<summary><strong>Probability</strong> · 20 exercises</summary>
+### Probability · 20 exercises
 
 | Exercise | Difficulty | Practice style |
 |---|---|---|
@@ -92,10 +161,8 @@ Run `python3 check.py` for the full suite of 576 checks (192 cases × 3 language
 | [Two hypotheses, two flips](problems/biased-update/) | Medium | Jane Street |
 | [A one-lot spread that sometimes fills](problems/maker-spread/) | Hard | Jane Street |
 
-</details>
 
-<details>
-<summary><strong>Mental math</strong> · 10 exercises</summary>
+### Mental math · 10 exercises
 
 | Exercise | Difficulty | Practice style |
 |---|---|---|
@@ -110,6 +177,5 @@ Run `python3 check.py` for the full suite of 576 checks (192 cases × 3 language
 | [Exact division](problems/even-divide/) | Easy | Jane Street |
 | [Mixed desk screen](problems/desk-screen/) | Hard | Jane Street |
 
-</details>
 
 Exercises and the original 30 coding solutions come from [QuantLeak Practice](https://quantleak.zip/practice). The 20 probability puzzles and 10 mental-math drills include offline coding variants. Jane Street, Citadel and HRT are editorial style labels for practicing different skills. They do not establish interview provenance.

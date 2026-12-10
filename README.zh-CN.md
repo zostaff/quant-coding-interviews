@@ -6,6 +6,8 @@
 
 60 道练习，涵盖限价簿撮合、条件概率和交易台心算。每题含 Python、C++ 和 Rust 参考解答，共用一套输入输出测试。
 
+[白板题](#四道白板题) · [备考路线](#按目标选择路线) · [全部 60 题](#题库)
+
 ## 从这三题开始
 
 | 练习 | 挑战 |
@@ -26,10 +28,79 @@ python3 check.py max-drawdown --lang python
 
 运行 `python3 check.py` 可执行全部 576 项检查（192 组样例 × 3 种语言）。
 
+## 四道白板题
+
+### 1. 一次扫描找出最大回撤
+
+某账户依次按 **100、120、90、130、80** 估值。只允许扫描一次，哪一组先后出现的高点和低点造成最大回撤？
+
+![五次估值的价格、历史峰值和回撤](assets/running-peak-zh.svg)
+
+只需记录两个量：截至当前的最高价，以及截至当前的最大回撤。第三笔价格为 90，回撤为 30。价格创下 130 的新高时，当前回撤归零；最后跌到 80，最大回撤变成 **50**。单调上涨时答案为零。时间复杂度 O(n)，额外空间 O(1)。
+
+[阅读题目](problems/max-drawdown/) · [查看四组测试](problems/max-drawdown/tests.json)
+
+### 2. 逐步回放同价位队列
+
+两笔挂单处在同一价位。队首成交三单位，随后又有新单加入。部分成交的挂单还能保留原来的优先级吗？
+
+![先进先出队列的五个状态](assets/fifo-replay-zh.svg)
+
+从左往右读。订单 1 最初挂五单位，成交三单位，剩余两单位仍在队首。撤掉订单 2，再加入订单 3，最终输出两行：`1 2` 和 `3 1`。面试追问：如果给出的只是订单编号，你的数据结构要花多少时间找到并撤掉它？
+
+[运行队列题](problems/queue-position/) · [扩展到双边限价簿](problems/limit-book/)
+
+### 3. 给知情卖方报价
+
+资产的真实价值等概率为 1、2 或 3。你的买价是 2，卖方知道真实价值，可以拒绝。先估算**每笔成交**的期望盈亏，再看下图。
+
+![三种真实价值及卖方的选择](assets/adverse-selection-zh.svg)
+
+报价前的期望价值是 2。一旦成交，真实价值只能是 1 或 2，两者仍等概率。你花 2 买入，平均价值为 1.5。如果面试官改问**每次报价**的平均盈亏，还要计入未成交的情形：(−1 + 0 + 0) / 3 = −1/3。
+
+[尝试知情卖方题](problems/bid-gets-hit/) · [计算双边报价的期望收益](problems/maker-spread/)
+
+### 4. 快速换算基点
+
+价格从 125 升到 126，一共涨了多少个基点？分母用起始价格，并保留涨跌符号。
+
+![上涨一个价格点折合 80 个基点](assets/basis-points-zh.svg)
+
+反过来验算：从 126 跌回 125，变化约为 −79.37 个基点，因为起始价变了。可以在本地检查有符号的输入，也可以用在线训练器限时作答。
+
+[查看测试用例](problems/move-in-bps/tests.json) · [开始限时练习](https://quantleak.zip/practice/move-in-bps)
+
+## 按目标选择路线
+
+| 目标 | 建议顺序 | 试着口头回答 |
+|---|---|---|
+| 量化研究 | [最大回撤](problems/max-drawdown/) → [滞后信号](problems/signal-backtest/) → [因子盈亏](problems/factor-pnl/) | 在收益发生之前，哪些量已经可以观测？ |
+| 交易系统 | [环形缓冲区](problems/ring-buffer/) → [同价位队列](problems/queue-position/) → [限价簿](problems/limit-book/) | 部分成交或撤单后，哪些约束必须始终成立？ |
+| 概率与交易 | [贝叶斯筛查](problems/bayes-screen/) → [知情卖方](problems/bid-gets-hit/) → [做市报价](problems/maker-spread/) | 哪些新信息会改变各状态的条件概率？ |
+| 交易台心算 | [中间价](problems/mid-price/) → [基点](problems/move-in-bps/) → [综合训练](problems/desk-screen/) | 精算之前能否报出单位、正负号和数量级？ |
+
+## 选择编程语言
+
+检查器接受题目目录名和可选的语言参数。先从样例预测输出，再运行对应解答。C++ 和 Rust 每题只在临时目录编译一次。
+
+```sh
+python3 check.py max-drawdown --lang python
+python3 check.py queue-position --lang cpp
+python3 check.py bid-gets-hit --lang rust
+```
+
+也可以把自定义行情直接送进解答程序：
+
+```sh
+printf '5\n100 120 90 130 80\n' | python3 problems/max-drawdown/solution.py
+# 50
+```
+
+每个目录都包含题面、`solution.py`、`solution.cpp`、`solution.rs` 和 `tests.json`。精确答案按输出词元逐一比较，数值题则使用测试文件指定的绝对误差。可以先在本地加入一个边界用例，再打开题解。
+
 ## 题库
 
-<details>
-<summary><strong>编程</strong> · 30 题</summary>
+### 编程 · 30 题
 
 | 题目 | 难度 | 练习风格 |
 |---|---|---|
@@ -64,10 +135,8 @@ python3 check.py max-drawdown --lang python
 | [二叉树看涨期权定价](problems/binomial-call/) | 困难 | Jane Street |
 | [固定种子的蒙特卡洛看涨期权定价](problems/monte-carlo-call/) | 中等 | Jane Street |
 
-</details>
 
-<details>
-<summary><strong>概率</strong> · 20 题</summary>
+### 概率 · 20 题
 
 | 题目 | 难度 | 练习风格 |
 |---|---|---|
@@ -92,10 +161,8 @@ python3 check.py max-drawdown --lang python
 | [两种假设与两次抛掷](problems/biased-update/) | 中等 | Jane Street |
 | [一手双边报价的期望收益](problems/maker-spread/) | 困难 | Jane Street |
 
-</details>
 
-<details>
-<summary><strong>心算</strong> · 10 题</summary>
+### 心算 · 10 题
 
 | 题目 | 难度 | 练习风格 |
 |---|---|---|
@@ -110,6 +177,5 @@ python3 check.py max-drawdown --lang python
 | [整除速算](problems/even-divide/) | 简单 | Jane Street |
 | [交易台综合心算](problems/desk-screen/) | 困难 | Jane Street |
 
-</details>
 
 题目及原有的 30 道编程题解来自 [QuantLeak Practice](https://quantleak.zip/practice)。本仓库为 20 道概率题和 10 种心算训练补充了可在本地运行的编程版本。Jane Street、Citadel 和 HRT 是编者按技能设置的练习风格标签，并不代表题目出自这些公司的面试。
