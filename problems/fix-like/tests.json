@@ -1,0 +1,17 @@
+{
+  "absolute_tolerance": null,
+  "cases": [
+    {
+      "input": "2\n35=D|55=AAPL|54=1|38=100|44=15025\n55=MSFT|38=5\n",
+      "output": "D AAPL 1 100 15025\n- MSFT - 5 -\n"
+    },
+    {
+      "input": "1\n44=10|38=2|54=2|55=IBM|35=D|99=NO\n",
+      "output": "D IBM 2 2 10\n"
+    },
+    {
+      "input": "1\n35=8|11=ABC\n",
+      "output": "8 - - - -\n"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+use std::io::{self, Read};
+
+fn solve(prior: f64) -> f64 {
+    prior / (prior + 0.5 * (1.0 - prior))
+}
+
+fn main() {
+    let mut input = String::new();
+    io::stdin().read_to_string(&mut input).unwrap();
+    let mut values = input.split_whitespace().map(|x| x.parse::<f64>().unwrap());
+    let prior = values.next().unwrap();
+    println!("{}", solve(prior));
+}

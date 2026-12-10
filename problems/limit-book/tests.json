@@ -1,0 +1,21 @@
+{
+  "absolute_tolerance": null,
+  "cases": [
+    {
+      "input": "3\nADD 1 S 101 5\nADD 2 B 100 10\nADD 3 B 101 4\n",
+      "output": "4 101\nBID 100 10\nASK 101 1\n"
+    },
+    {
+      "input": "4\nADD 1 B 100 5\nADD 2 B 100 3\nCXL 1\nADD 3 S 100 4\n",
+      "output": "3 100\nBID 0 0\nASK 100 1\n"
+    },
+    {
+      "input": "3\nADD 1 S 105 2\nADD 2 S 103 2\nADD 3 B 105 5\n",
+      "output": "2 103\n2 105\nBID 105 1\nASK 0 0\n"
+    },
+    {
+      "input": "2\nCXL 9\nADD 1 B 10 1\n",
+      "output": "BID 10 1\nASK 0 0\n"
+    }
+  ]
+}

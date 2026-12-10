@@ -1,0 +1,61 @@
+{
+  "absolute_tolerance": 1e-06,
+  "cases": [
+    {
+      "input": "mul 12 3\n",
+      "output": "36\n"
+    },
+    {
+      "input": "mul 39 9\n",
+      "output": "351\n"
+    },
+    {
+      "input": "percent 15 80\n",
+      "output": "12\n"
+    },
+    {
+      "input": "percent 25 60\n",
+      "output": "15\n"
+    },
+    {
+      "input": "frac 1 8\n",
+      "output": "12.5\n"
+    },
+    {
+      "input": "frac 3 4\n",
+      "output": "75\n"
+    },
+    {
+      "input": "mid 98 102\n",
+      "output": "100\n"
+    },
+    {
+      "input": "mid 41 43\n",
+      "output": "42\n"
+    },
+    {
+      "input": "pnl 25 -2\n",
+      "output": "-50\n"
+    },
+    {
+      "input": "pnl 10 3\n",
+      "output": "30\n"
+    },
+    {
+      "input": "bps 125 1\n",
+      "output": "80\n"
+    },
+    {
+      "input": "bps 200 -2\n",
+      "output": "-100\n"
+    },
+    {
+      "input": "div 144 12\n",
+      "output": "12\n"
+    },
+    {
+      "input": "div 100 4\n",
+      "output": "25\n"
+    }
+  ]
+}

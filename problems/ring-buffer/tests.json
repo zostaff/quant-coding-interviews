@@ -1,0 +1,17 @@
+{
+  "absolute_tolerance": null,
+  "cases": [
+    {
+      "input": "2 6\nPUSH 1\nPUSH 2\nPUSH 3\nPOP\nPUSH 4\nPOP\n",
+      "output": "OK\nOK\nFULL\n1\nOK\n2\n"
+    },
+    {
+      "input": "1 3\nPOP\nPUSH 9\nPOP\n",
+      "output": "EMPTY\nOK\n9\n"
+    },
+    {
+      "input": "3 4\nPUSH 1\nPOP\nPOP\nPUSH 2\n",
+      "output": "OK\n1\nEMPTY\nOK\n"
+    }
+  ]
+}

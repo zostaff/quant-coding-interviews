@@ -1,0 +1,17 @@
+{
+  "absolute_tolerance": null,
+  "cases": [
+    {
+      "input": "4\n1 1 -2 0\n10 11 11 9\n",
+      "output": "5\n"
+    },
+    {
+      "input": "3\n-1 2 5\n8 6 6\n",
+      "output": "2\n"
+    },
+    {
+      "input": "2\n4 4\n3 10\n",
+      "output": "28\n"
+    }
+  ]
+}

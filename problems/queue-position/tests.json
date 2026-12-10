@@ -1,0 +1,17 @@
+{
+  "absolute_tolerance": null,
+  "cases": [
+    {
+      "input": "5\nADD 1 5\nADD 2 4\nEXEC 3\nCXL 2\nADD 3 1\n",
+      "output": "1 2\n3 1\n"
+    },
+    {
+      "input": "3\nADD 7 2\nEXEC 2\nEXEC 1\n",
+      "output": "EMPTY\n"
+    },
+    {
+      "input": "4\nADD 1 1\nADD 2 1\nCXL 1\nCXL 9\n",
+      "output": "2 1\n"
+    }
+  ]
+}

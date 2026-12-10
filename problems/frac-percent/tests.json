@@ -1,0 +1,13 @@
+{
+  "absolute_tolerance": 1e-06,
+  "cases": [
+    {
+      "input": "1 8\n",
+      "output": "12.5\n"
+    },
+    {
+      "input": "3 4\n",
+      "output": "75\n"
+    }
+  ]
+}
