@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/max-two-dice)
+
 # Expected larger face
 
-Medium · probability · Jane Street-style
+**Medium** · Probability · Jane Street-style
 
 Two fair dice are rolled. What is the expected value of the larger face (if they tie, that face)?
 
@@ -10,15 +12,15 @@ Read `sides` from standard input (number of faces per fair die; sum k*(2k-1)/sid
 
 Give a decimal. Fractions are welcome if you convert them.
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 6
 ```
 
-Output
+**Output**
 
 ```text
 4.472222222222222
@@ -30,4 +32,12 @@ Enumerate the 36 pairs or sum the survival function. The expectation is 161/36.
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/max-two-dice)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py max-two-dice
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

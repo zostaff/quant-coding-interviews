@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/second-moment)
+
 # Rolling second moment
 
-Medium · coding · Citadel-style
+**Medium** · Coding · Citadel-style
 
 A z-score needs a mean and a second moment. For each window of width w, print the exact integer
 
@@ -12,16 +14,16 @@ Input: n, w, then n integers. Output: n−w+1 integers on one line.
 
 1 ≤ w ≤ n ≤ 100000 · values are small enough that the moment fits in a signed 64-bit integer
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 5 3
 1 2 3 4 5
 ```
 
-Output
+**Output**
 
 ```text
 6 6 6
@@ -33,4 +35,12 @@ Let S be the window sum and Q the sum of squares. The printed value is w·Q − 
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/second-moment)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py second-moment
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

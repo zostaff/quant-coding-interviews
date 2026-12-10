@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/fix-like)
+
 # Read a FIX-like order line
 
-Easy · coding · HRT-style
+**Easy** · Coding · HRT-style
 
 A toy order gateway sends one message per line. Fields are separated by `|` and look like `tag=value`. You care about five tags, printed in this order: 35 (message type), 55 (symbol), 54 (side), 38 (quantity), 44 (price). A missing tag prints `-`. Ignore any other tags. Values contain no spaces or pipes.
 
@@ -8,9 +10,9 @@ Input: n, then n message lines. Output: n lines of five fields.
 
 1 ≤ n ≤ 1000 · each line is shorter than 500 characters
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 2
@@ -18,7 +20,7 @@ Input
 55=MSFT|38=5
 ```
 
-Output
+**Output**
 
 ```text
 D AAPL 1 100 15025
@@ -31,4 +33,12 @@ Parse each line into a map from tag to value. Read the five tags you were asked 
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/fix-like)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py fix-like
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

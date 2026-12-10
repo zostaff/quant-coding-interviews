@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/two-headed-coin)
+
 # Fair coin or two-headed coin
 
-Medium · probability · Jane Street-style
+**Medium** · Probability · Jane Street-style
 
 A drawer has two coins. One is fair, one has heads on both sides. You pick one at random, flip it once, and see heads. What is the probability you are holding the two-headed coin?
 
@@ -10,15 +12,15 @@ Read `prior` from standard input (prior probability of the two-headed coin; othe
 
 Give a decimal. Fractions are welcome if you convert them.
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 0.5
 ```
 
-Output
+**Output**
 
 ```text
 0.6666666666666666
@@ -30,4 +32,12 @@ P(H | two-headed) = 1, P(H | fair) = 1/2, equal priors. Posterior of the two-hea
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/two-headed-coin)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py two-headed-coin
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/frac-percent)
+
 # A fraction as a percent
 
-Easy · mental · Jane Street-style
+**Easy** · Mental math · Jane Street-style
 
 You have 60 seconds. Answer as many as you can. A wrong answer costs the point and the clock keeps running. The round is solved once your correct count reaches the mark for this drill. Your best correct count on this browser is kept.
 
@@ -10,15 +12,15 @@ Read `numerator denominator` from standard input (convert a fraction to percent;
 
 60 seconds · integer answers
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 1 8
 ```
 
-Output
+**Output**
 
 ```text
 12.5
@@ -30,4 +32,12 @@ These are the same operations a junior is asked to do while a senior watches the
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/frac-percent)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py frac-percent
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

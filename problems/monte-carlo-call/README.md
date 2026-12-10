@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/monte-carlo-call)
+
 # Seeded Monte Carlo call
 
-Medium · coding · Jane Street-style
+**Medium** · Coding · Jane Street-style
 
 Price a call by a seeded random walk so two candidates get the same number. The generator is
 
@@ -12,15 +14,15 @@ Input: `seed N steps S K`. Output: one integer. N and steps are small (at most a
 
 1 ≤ N ≤ 400 · 1 ≤ steps ≤ 40 · seed fits in a signed 64-bit integer
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 1 100 10 20 20
 ```
 
-Output
+**Output**
 
 ```text
 0
@@ -32,4 +34,12 @@ One linear congruential stream feeds every path in order. The discounted rate is
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/monte-carlo-call)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py monte-carlo-call
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

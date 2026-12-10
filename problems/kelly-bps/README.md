@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/kelly-bps)
+
 # Kelly fraction in basis points
 
-Medium · coding · Citadel-style
+**Medium** · Coding · Citadel-style
 
 A bet pays net odds b: if you stake 1 and win, profit is b; if you lose, you lose the stake. The win probability is p. The Kelly fraction of bankroll is f = p − (1−p)/b, clamped to [0, 1].
 
@@ -10,15 +12,15 @@ Input: one line, `p_bps b_bps`. Output: one integer.
 
 0 ≤ p_bps ≤ 10000 · 1 ≤ b_bps ≤ 1e6
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 6000 10000
 ```
 
-Output
+**Output**
 
 ```text
 2000
@@ -30,4 +32,12 @@ Substitute p = p_bps/10000 and b = b_bps/10000 into f = p − (1−p)/b and clea
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/kelly-bps)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py kelly-bps
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

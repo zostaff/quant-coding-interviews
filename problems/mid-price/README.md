@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/mid-price)
+
 # Mid of a two-sided quote
 
-Easy · mental · Jane Street-style
+**Easy** · Mental math · Jane Street-style
 
 You have 60 seconds. Answer as many as you can. A wrong answer costs the point and the clock keeps running. The round is solved once your correct count reaches the mark for this drill. Your best correct count on this browser is kept.
 
@@ -10,15 +12,15 @@ Read `bid ask` from standard input (midpoint of the two prices). Print one numbe
 
 60 seconds · integer answers
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 98 102
 ```
 
-Output
+**Output**
 
 ```text
 100
@@ -30,4 +32,12 @@ These are the same operations a junior is asked to do while a senior watches the
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/mid-price)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py mid-price
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

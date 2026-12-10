@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/flips-until-heads)
+
 # Expected flips until the first heads
 
-Easy · probability · Jane Street-style
+**Easy** · Probability · Jane Street-style
 
 A fair coin is flipped until the first heads. What is the expected number of flips, including the successful one?
 
@@ -10,15 +12,15 @@ Read `p` from standard input (positive probability of heads per flip). Print one
 
 Give a decimal. Fractions are welcome if you convert them.
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 0.5
 ```
 
-Output
+**Output**
 
 ```text
 2
@@ -30,4 +32,12 @@ E = 1 + (1/2)·0 + (1/2)·E, so E = 2.
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/flips-until-heads)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py flips-until-heads
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

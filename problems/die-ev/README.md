@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/die-ev)
+
 # Expected face of a fair die
 
-Easy · probability · Jane Street-style
+**Easy** · Probability · Jane Street-style
 
 A fair six-sided die is rolled once. What is the expected face value?
 
@@ -10,15 +12,15 @@ Read `sides` from standard input (fair die with faces 1 through sides). Print on
 
 Give a decimal. Fractions are welcome if you convert them.
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 6
 ```
 
-Output
+**Output**
 
 ```text
 3.5
@@ -30,4 +32,12 @@ E = (1+2+3+4+5+6)/6 = 3.5.
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/die-ev)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py die-ev
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

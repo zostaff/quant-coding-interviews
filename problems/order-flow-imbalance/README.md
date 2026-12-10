@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/order-flow-imbalance)
+
 # Order-flow imbalance
 
-Easy · coding · HRT-style
+**Easy** · Coding · HRT-style
 
 Trades are signed: +1 is a buyer-initiated print, −1 is seller-initiated, followed by a positive size. Let B be aggressive buy size and S be aggressive sell size. Print two integers: the net B−S, then the imbalance in basis points
 
@@ -12,9 +14,9 @@ Input: n, then n lines of `sign size`. Output: two integers.
 
 1 ≤ n ≤ 100000 · sign is −1 or 1
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 4
@@ -24,7 +26,7 @@ Input
 -1 2
 ```
 
-Output
+**Output**
 
 ```text
 10 4545
@@ -36,4 +38,12 @@ Sum sizes on each side of the tape. The first output is the net. The second is t
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/order-flow-imbalance)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py order-flow-imbalance
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

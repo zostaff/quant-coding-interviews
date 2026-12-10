@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/sortino-milli)
+
 # Sortino against a zero target
 
-Medium · coding · Citadel-style
+**Medium** · Coding · Citadel-style
 
 Same integer returns as the Sharpe drill, but the denominator only punishes losses. Let D be the sum of squares of the strictly negative returns (zeros and gains contribute nothing). Print
 
@@ -12,16 +14,16 @@ Input: n, then n returns. Output: one integer.
 
 2 ≤ n ≤ 100000
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 5
 1 2 -1 3 0
 ```
 
-Output
+**Output**
 
 ```text
 2500
@@ -33,4 +35,12 @@ Downside deviation here is the root-mean-square of the negative part, with the m
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/sortino-milli)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py sortino-milli
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

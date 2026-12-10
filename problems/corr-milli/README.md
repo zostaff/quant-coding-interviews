@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/corr-milli)
+
 # Correlation in milli-units
 
-Medium · coding · Citadel-style
+**Medium** · Coding · Citadel-style
 
 Two aligned integer series x and y have the same length n. Their population correlation, scaled by 1000 and truncated toward zero, is
 
@@ -12,9 +14,9 @@ Input: n, then n values of x, then n values of y. Output: one integer.
 
 2 ≤ n ≤ 100000 · products fit in a signed 64-bit integer
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 4
@@ -22,7 +24,7 @@ Input
 1 2 3 5
 ```
 
-Output
+**Output**
 
 ```text
 1000
@@ -34,4 +36,12 @@ Compute five accumulators: Σx, Σy, Σx², Σy², Σxy. Plug them into the inte
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/corr-milli)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py corr-milli
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

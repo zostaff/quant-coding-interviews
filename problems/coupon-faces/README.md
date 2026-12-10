@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/coupon-faces)
+
 # Expected rolls to see every face
 
-Hard · probability · Jane Street-style
+**Hard** · Probability · Jane Street-style
 
 You roll a fair die until every face has appeared at least once. What is the expected number of rolls?
 
@@ -10,15 +12,15 @@ Read `sides` from standard input (integer number of equally likely faces, 1..100
 
 Give a decimal. Fractions are welcome if you convert them.
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 6
 ```
 
-Output
+**Output**
 
 ```text
 14.7
@@ -30,4 +32,12 @@ E = 6·(1 + 1/2 + 1/3 + 1/4 + 1/5 + 1/6) = 14.7.
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/coupon-faces)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py coupon-faces
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

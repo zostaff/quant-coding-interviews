@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/two-tickets)
+
 # At least one winning ticket
 
-Medium · probability · Jane Street-style
+**Medium** · Probability · Jane Street-style
 
 You bought two tickets. Each wins or loses independently with equal probability, and you are told that at least one of them won. What is the probability that both won?
 
@@ -10,15 +12,15 @@ Read `p` from standard input (independent ticket win probability, 0 < p <= 1). P
 
 Give a decimal. Fractions are welcome if you convert them.
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 0.5
 ```
 
-Output
+**Output**
 
 ```text
 0.3333333333333333
@@ -30,4 +32,12 @@ The conditional sample space is {win/win, win/lose, lose/win}, so the probabilit
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/two-tickets)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py two-tickets
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/pocket-pair)
+
 # Matching ranks in two cards
 
-Easy · probability · Jane Street-style
+**Easy** · Probability · Jane Street-style
 
 Two cards are dealt from a standard 52-card deck. What is the probability they share a rank?
 
@@ -10,15 +12,15 @@ Read `ranks suits` from standard input (balanced deck with ranks*suits > 1). Pri
 
 Give a decimal. Fractions are welcome if you convert them.
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 13 4
 ```
 
-Output
+**Output**
 
 ```text
 0.058823529411764705
@@ -30,4 +32,12 @@ Whatever the first card is, 3 of the other 51 cards pair it. The probability is 
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/pocket-pair)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py pocket-pair
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

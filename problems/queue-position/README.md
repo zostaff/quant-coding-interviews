@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/queue-position)
+
 # FIFO queue at one price
 
-Medium · coding · HRT-style
+**Medium** · Coding · HRT-style
 
 One price level, first-in first-out. Commands:
 
@@ -14,9 +16,9 @@ Input: n, then n commands.
 
 1 ≤ n ≤ 5000 · quantities are positive
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 5
@@ -27,7 +29,7 @@ CXL 2
 ADD 3 1
 ```
 
-Output
+**Output**
 
 ```text
 1 2
@@ -40,4 +42,12 @@ Store the level as a queue. Executions only touch the front. Cancels scan for th
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/queue-position)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py queue-position
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

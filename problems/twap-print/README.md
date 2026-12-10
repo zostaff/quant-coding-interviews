@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/twap-print)
+
 # Time-weighted average print
 
-Easy · coding · Citadel-style
+**Easy** · Coding · Citadel-style
 
 A TWAP slice samples the mid at n evenly spaced times. Mids are positive integers. Print the average truncated toward zero.
 
@@ -8,16 +10,16 @@ Input: n, then n mids. Output: one integer.
 
 1 ≤ n ≤ 100000 · 1 ≤ mid ≤ 1e9
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 4
 10 12 11 15
 ```
 
-Output
+**Output**
 
 ```text
 12
@@ -29,4 +31,12 @@ Equal weights make TWAP the arithmetic mean. Truncate the integer division.
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/twap-print)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py twap-print
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

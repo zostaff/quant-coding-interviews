@@ -1,24 +1,37 @@
 # Quant Coding Interviews
-English · [简体中文](README.zh-CN.md)
 
-60 quant interview exercises, each with a runnable Python, C++ and Rust solution. Work through 30 coding problems, 20 probability puzzles and 10 mental-math drills. The probability and arithmetic tracks add offline coding variants to the original browser exercises.
+![Quant Coding Interviews — 130 − 80 = 50](assets/drawdown.svg)
 
-[Open the trainer](https://quantleak.zip/practice) · [Start with maximum drawdown](problems/max-drawdown)
+**English** · [简体中文](README.zh-CN.md) · [Practice online](https://quantleak.zip/practice)
+
+Match a limit order, price a fill against an informed seller, or find the worst drawdown in a price path. Each of the 60 exercises includes Python, C++ and Rust solutions that run against the same fixtures.
+
+## Try one
+
+| Exercise | Your challenge |
+|---|---|
+| [Maximum drawdown](problems/max-drawdown/) | Find the largest drop from a previous peak in a single pass. |
+| [The informed seller](problems/bid-gets-hit/) | The seller knows the true value. What does a fill tell you about your bid? |
+| [Limit order book](problems/limit-book/) | Match adds, cancels and partial fills in price–time order. |
 
 ## Run locally
 
-Requires Python 3.9+. To test C++ or Rust, install a C++17 compiler or rustc respectively. Use --lang to select just one language.
+The Python track needs Python 3.9+. To run all three languages, also install a C++17 compiler and rustc.
 
 ```sh
+git clone https://github.com/zostaff/quant-coding-interviews.git
+cd quant-coding-interviews
 python3 check.py max-drawdown --lang python
-python3 check.py
 ```
 
-Style labels are editorial practice tracks. Jane Street emphasizes probability and pricing, Citadel data and risk, and HRT microstructure and systems. They make no claim about which company asked a question. Statements and original coding solutions are sourced from [QuantLeak Practice](https://quantleak.zip/practice).
+Run `python3 check.py` for the full suite of 576 checks (192 cases × 3 languages).
 
-## Coding
+## Problem index
 
-| Problem | Difficulty | Style |
+<details>
+<summary><strong>Coding</strong> · 30 exercises</summary>
+
+| Exercise | Difficulty | Practice style |
 |---|---|---|
 | [Peak-to-trough drawdown](problems/max-drawdown/) | Easy | Citadel |
 | [One round-trip in a price path](problems/best-trade/) | Easy | Citadel |
@@ -51,9 +64,12 @@ Style labels are editorial practice tracks. Jane Street emphasizes probability a
 | [Integer binomial call](problems/binomial-call/) | Hard | Jane Street |
 | [Seeded Monte Carlo call](problems/monte-carlo-call/) | Medium | Jane Street |
 
-## Probability
+</details>
 
-| Problem | Difficulty | Style |
+<details>
+<summary><strong>Probability</strong> · 20 exercises</summary>
+
+| Exercise | Difficulty | Practice style |
 |---|---|---|
 | [Expected face of a fair die](problems/die-ev/) | Easy | Jane Street |
 | [Chance two dice sum to 7](problems/two-dice-seven/) | Easy | Jane Street |
@@ -76,9 +92,12 @@ Style labels are editorial practice tracks. Jane Street emphasizes probability a
 | [Two hypotheses, two flips](problems/biased-update/) | Medium | Jane Street |
 | [A one-lot spread that sometimes fills](problems/maker-spread/) | Hard | Jane Street |
 
-## Mental math
+</details>
 
-| Problem | Difficulty | Style |
+<details>
+<summary><strong>Mental math</strong> · 10 exercises</summary>
+
+| Exercise | Difficulty | Practice style |
 |---|---|---|
 | [Two digits by one digit](problems/mul-2x1/) | Easy | Jane Street |
 | [Two digits by two digits](problems/mul-2x2/) | Medium | Jane Street |
@@ -90,3 +109,7 @@ Style labels are editorial practice tracks. Jane Street emphasizes probability a
 | [A price move in basis points](problems/move-in-bps/) | Medium | Jane Street |
 | [Exact division](problems/even-divide/) | Easy | Jane Street |
 | [Mixed desk screen](problems/desk-screen/) | Hard | Jane Street |
+
+</details>
+
+Exercises and the original 30 coding solutions come from [QuantLeak Practice](https://quantleak.zip/practice). The 20 probability puzzles and 10 mental-math drills include offline coding variants. Jane Street, Citadel and HRT are editorial style labels for practicing different skills. They do not establish interview provenance.

@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/best-trade)
+
 # One round-trip in a price path
 
-Easy · coding · Citadel-style
+**Easy** · Coding · Citadel-style
 
 You may buy one print and sell a later print of the same name. Prices are positive integers. The profit is the sale price minus the buy price. Return the best profit, or 0 if every later print is worse.
 
@@ -8,16 +10,16 @@ Input: n, then n prices. Output: one integer.
 
 1 ≤ n ≤ 100000 · 1 ≤ price ≤ 1e9
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 6
 7 1 5 3 6 4
 ```
 
-Output
+**Output**
 
 ```text
 5
@@ -29,4 +31,12 @@ Scan left to right. Keep the cheapest price already seen and the best sale-minus
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/best-trade)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py best-trade
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

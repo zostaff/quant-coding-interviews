@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/at-least-one-six)
+
 # At least one six in four rolls
 
-Easy · probability · Jane Street-style
+**Easy** · Probability · Jane Street-style
 
 You roll a fair die four times. What is the probability of seeing at least one six?
 
@@ -10,15 +12,15 @@ Read `p rolls` from standard input (probability of a hit on each independent rol
 
 Give a decimal. Fractions are welcome if you convert them.
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 0.16666666666666666 4
 ```
 
-Output
+**Output**
 
 ```text
 0.5177469135802469
@@ -30,4 +32,12 @@ P(no six) = (5/6)^4. Subtract from 1.
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/at-least-one-six)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py at-least-one-six
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

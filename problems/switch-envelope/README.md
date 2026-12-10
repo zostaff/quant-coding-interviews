@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/switch-envelope)
+
 # Two of three envelopes
 
-Medium · probability · Jane Street-style
+**Medium** · Probability · Jane Street-style
 
 Three sealed envelopes are shuffled. Exactly one holds a bonus. You pick one and do not open it. The host, who knows the contents, opens a different empty envelope. You may stick or switch to the remaining closed envelope. What is the probability of getting the bonus if you switch?
 
@@ -10,15 +12,15 @@ Read `count` from standard input (integer envelope count >= 3; host opens all bu
 
 Give a decimal. Fractions are welcome if you convert them.
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 3
 ```
 
-Output
+**Output**
 
 ```text
 0.6666666666666666
@@ -30,4 +32,12 @@ Switching wins with probability 2/3. Sticking wins with probability 1/3. The hos
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/switch-envelope)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py switch-envelope
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

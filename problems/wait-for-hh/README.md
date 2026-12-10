@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/wait-for-hh)
+
 # Flips until heads-heads
 
-Hard · probability · Jane Street-style
+**Hard** · Probability · Jane Street-style
 
 A fair coin is flipped until two heads appear in a row. What is the expected number of flips?
 
@@ -10,15 +12,15 @@ Read `p` from standard input (positive probability of heads on each independent 
 
 Give a decimal. Fractions are welcome if you convert them.
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 0.5
 ```
 
-Output
+**Output**
 
 ```text
 6
@@ -30,4 +32,12 @@ Let E0 be the expectation with no progress and EH the expectation after a single
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/wait-for-hh)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py wait-for-hh
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

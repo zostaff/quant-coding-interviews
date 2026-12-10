@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/red-ace)
+
 # An ace, given that the card is red
 
-Easy · probability · Jane Street-style
+**Easy** · Probability · Jane Street-style
 
 A standard 52-card deck is shuffled and one card is drawn. You are told it is red. What is the probability it is an ace?
 
@@ -10,15 +12,15 @@ Read `aces red_cards` from standard input (red aces and total red cards; red_car
 
 Give a decimal. Fractions are welcome if you convert them.
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 2 26
 ```
 
-Output
+**Output**
 
 ```text
 0.07692307692307693
@@ -30,4 +32,12 @@ Output
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/red-ace)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py red-ace
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

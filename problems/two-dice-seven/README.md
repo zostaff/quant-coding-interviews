@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/two-dice-seven)
+
 # Chance two dice sum to 7
 
-Easy · probability · Jane Street-style
+**Easy** · Probability · Jane Street-style
 
 Two fair dice are rolled. What is the probability that the faces sum to 7?
 
@@ -10,15 +12,15 @@ Read `sides target` from standard input (two fair dice; integer target between 2
 
 Give a decimal. Fractions are welcome if you convert them.
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 6 7
 ```
 
-Output
+**Output**
 
 ```text
 0.16666666666666666
@@ -30,4 +32,12 @@ Six of the 36 ordered outcomes sum to 7, so the probability is 1/6.
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/two-dice-seven)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py two-dice-seven
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

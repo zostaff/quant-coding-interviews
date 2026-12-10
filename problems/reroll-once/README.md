@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/reroll-once)
+
 # One optional reroll
 
-Medium · probability · Jane Street-style
+**Medium** · Probability · Jane Street-style
 
 You roll a fair die. You may keep the face or discard it and take a fresh independent roll, which you must keep. You want to maximize the expected face. What expected face does the best policy achieve?
 
@@ -10,15 +12,15 @@ Read `sides` from standard input (number of sides on a fair die, integer 1..1000
 
 Give a decimal. Fractions are welcome if you convert them.
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 6
 ```
 
-Output
+**Output**
 
 ```text
 4.25
@@ -30,4 +32,12 @@ Keep 4, 5, 6 and reroll the rest. Expectation = (4+5+6)/6 + (1/2)·3.5 = 4.25.
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/reroll-once)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py reroll-once
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/sharpe-milli)
+
 # Sharpe in milli-units
 
-Medium · coding · Citadel-style
+**Medium** · Coding · Citadel-style
 
 Daily simple returns are integers (a return of 5 means five units, not five percent). The risk-free rate is 0. Using the population standard deviation, the Sharpe ratio is mean / stdev. Print it scaled by 1000 and truncated toward zero:
 
@@ -12,16 +14,16 @@ Input: n, then n returns (may be negative). Output: one integer.
 
 2 ≤ n ≤ 100000 · returns fit so the variance numerator fits in a signed 64-bit integer
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 5
 1 2 -1 3 0
 ```
 
-Output
+**Output**
 
 ```text
 714
@@ -33,4 +35,12 @@ Compute the sum and the sum of squares. The printed Sharpe is a toward-zero divi
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/sharpe-milli)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py sharpe-milli
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)

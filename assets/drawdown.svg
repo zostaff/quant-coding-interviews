@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="250" viewBox="0 0 1040 250" role="img" aria-labelledby="title desc">
+<title id="title">Quant Coding Interviews</title><desc id="desc">The first exercise: prices rise to 130 before dropping to 80, a drawdown of 50.</desc>
+<rect width="1040" height="250" rx="14" fill="#102523"/>
+<g fill="#eaf4e8" font-family="Helvetica,Arial,sans-serif" font-size="63" font-weight="700"><text x="44" y="106">Quant Coding</text><text x="44" y="177">Interviews</text></g>
+<g fill="#a0beb3" font-family="monospace" font-size="16"><text x="48" y="215">PYTHON  /  C++  /  RUST</text><text x="558" y="46">01   MAXIMUM DRAWDOWN</text></g>
+<g stroke="#324d47" stroke-width="1"><path d="M560 75H986 M560 125H986 M560 175H986"/></g>
+<path d="M570 135L661 95L752 155L843 75L934 175" fill="none" stroke="#abef9b" stroke-width="4" stroke-linejoin="round"/>
+<g fill="#abef9b"><circle cx="570" cy="135" r="4"/><circle cx="661" cy="95" r="4"/><circle cx="752" cy="155" r="4"/><circle cx="843" cy="75" r="5"/><circle cx="934" cy="175" r="5"/></g>
+<path d="M850 75H967V175H942" fill="none" stroke="#e9b875" stroke-dasharray="4 4"/>
+<g font-family="monospace" font-size="15" fill="#eaf4e8"><text x="825" y="66">130</text><text x="925" y="199">80</text></g>
+<text x="558" y="218" fill="#e9b875" font-family="monospace" font-size="17">130 − 80 = 50</text></svg>

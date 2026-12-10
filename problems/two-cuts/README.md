@@ -1,6 +1,8 @@
+[← Problem index](../../README.md#problem-index) · [Practice online](https://quantleak.zip/practice/two-cuts)
+
 # Two random cuts and a triangle
 
-Hard · probability · Jane Street-style
+**Hard** · Probability · Jane Street-style
 
 A stick is broken by choosing two cut points independently and uniformly along its length. What is the probability that the three pieces can form a triangle?
 
@@ -10,15 +12,15 @@ Read `limit` from standard input (maximum allowed piece as fraction of stick, fr
 
 Give a decimal. Fractions are welcome if you convert them.
 
-## Example
+## Worked example
 
-Input
+**Input**
 
 ```text
 0.5
 ```
 
-Output
+**Output**
 
 ```text
 0.25
@@ -30,4 +32,12 @@ Order the cuts. Each piece is less than half the stick on a set of area 1/4. The
 
 </details>
 
-[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Practice online](https://quantleak.zip/practice/two-cuts)
+## Run this exercise
+
+From the repository root:
+
+```sh
+python3 check.py two-cuts
+```
+
+[Python](solution.py) · [C++](solution.cpp) · [Rust](solution.rs) · [Test cases](tests.json)
